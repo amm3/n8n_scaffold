@@ -1,0 +1,14 @@
+{
+  "name": "Demo Triage Tickets",
+  "columns": [
+    {"name": "ticket_id", "type": "string"},
+    {"name": "subject", "type": "string"},
+    {"name": "category", "type": "string"},
+    {"name": "urgency", "type": "number"},
+    {"name": "reason", "type": "string"},
+    {"name": "note", "type": "string"},
+    {"name": "word_count", "type": "number"},
+    {"name": "execution_id", "type": "string"},
+    {"name": "created", "type": "date"}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "type": "object",
+  "properties": {
+    "category": {
+      "type": "string",
+      "description": "One category name copied exactly from the Categories list: same spelling, lowercase, no quotes. Use other if none fits."
+    },
+    "urgency": {
+      "type": "integer",
+      "description": "1, 2 or 3, by the Urgency scale."
+    },
+    "reason": {
+      "type": "string",
+      "description": "One sentence, at most about 25 words, naming what in the ticket decided the category."
+    }
+  },
+  "required": ["category", "urgency", "reason"]
+}

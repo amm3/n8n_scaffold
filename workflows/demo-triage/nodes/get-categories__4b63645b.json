@@ -1,0 +1,24 @@
+{
+  "parameters": {
+    "operation": "get",
+    "dataTableId": {
+      "__rl": true,
+      "value": "Demo Triage Categories",
+      "mode": "name"
+    },
+    "returnAll": true
+  },
+  "type": "n8n-nodes-base.dataTable",
+  "typeVersion": 1.1,
+  "position": [
+    660,
+    -100
+  ],
+  "id": "4b63645b-c40e-4093-a5ee-e7df130b2d53",
+  "name": "Get Categories",
+  "executeOnce": true,
+  "alwaysOutputData": true,
+  "notes": {
+    "$ref": "get-categories__4b63645b.notes.md"
+  }
+}

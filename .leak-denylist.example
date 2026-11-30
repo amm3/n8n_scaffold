@@ -1,0 +1,12 @@
+# Copy to .leak-denylist (gitignored) and list what only you know to look for.
+# One entry per line. Plain text matches case-insensitively anywhere in a line.
+# A line starting with "re:" is a regular expression, also case-insensitive.
+
+# Your domain, and any internal zone under it
+# mycompany.example
+
+# Hostnames and short names that only mean something inside your network
+# re:\bbuildbox\b
+
+# Names of your real workflows, tables and projects
+# Quarterly Invoice Run

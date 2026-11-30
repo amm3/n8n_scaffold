@@ -1,0 +1,26 @@
+{
+  "parameters": {
+    "model": {
+      "__rl": true,
+      "value": "claude-haiku-5-5",
+      "mode": "list",
+      "cachedResultName": "Claude Haiku 5.5"
+    },
+    "options": {
+      "maxTokensToSample": 4096,
+      "thinkingMode": "adaptive",
+      "effort": "low"
+    }
+  },
+  "type": "@n8n/n8n-nodes-langchain.lmChatAnthropic",
+  "typeVersion": 1.5,
+  "position": [
+    1080,
+    120
+  ],
+  "id": "6a88c740-f1fe-4447-a735-1c1806d60c65",
+  "name": "Classifier Model",
+  "notes": {
+    "$ref": "classifier-model__6a88c740.notes.md"
+  }
+}

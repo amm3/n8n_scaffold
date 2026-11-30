@@ -1,0 +1,145 @@
+[
+  {
+    "from": {
+      "id": "a1b0150f-fb1d-4906-9b91-9bfcf2555d57",
+      "name": "Build Prompt"
+    },
+    "output": "main",
+    "outputIndex": 0,
+    "to": {
+      "id": "5e60c579-a18d-4933-9dcc-7f898af9a235",
+      "name": "Classify Ticket"
+    },
+    "inputIndex": 0
+  },
+  {
+    "from": {
+      "id": "00ae6372-6e74-4dbd-a209-48965f6389e4",
+      "name": "Classification Parser"
+    },
+    "output": "ai_outputParser",
+    "outputIndex": 0,
+    "to": {
+      "id": "5e60c579-a18d-4933-9dcc-7f898af9a235",
+      "name": "Classify Ticket"
+    },
+    "inputIndex": 0
+  },
+  {
+    "from": {
+      "id": "6a88c740-f1fe-4447-a735-1c1806d60c65",
+      "name": "Classifier Model"
+    },
+    "output": "ai_languageModel",
+    "outputIndex": 0,
+    "to": {
+      "id": "5e60c579-a18d-4933-9dcc-7f898af9a235",
+      "name": "Classify Ticket"
+    },
+    "inputIndex": 0
+  },
+  {
+    "from": {
+      "id": "5e60c579-a18d-4933-9dcc-7f898af9a235",
+      "name": "Classify Ticket"
+    },
+    "output": "main",
+    "outputIndex": 0,
+    "to": {
+      "id": "cfde2ab6-c2ff-40a9-a942-f5506d64a13f",
+      "name": "Normalise Result"
+    },
+    "inputIndex": 0
+  },
+  {
+    "from": {
+      "id": "4b63645b-c40e-4093-a5ee-e7df130b2d53",
+      "name": "Get Categories"
+    },
+    "output": "main",
+    "outputIndex": 0,
+    "to": {
+      "id": "a1b0150f-fb1d-4906-9b91-9bfcf2555d57",
+      "name": "Build Prompt"
+    },
+    "inputIndex": 0
+  },
+  {
+    "from": {
+      "id": "cfde2ab6-c2ff-40a9-a942-f5506d64a13f",
+      "name": "Normalise Result"
+    },
+    "output": "main",
+    "outputIndex": 0,
+    "to": {
+      "id": "577f46f8-5aa0-45f7-817a-f705fff47b67",
+      "name": "Save Ticket"
+    },
+    "inputIndex": 0
+  },
+  {
+    "from": {
+      "id": "577f46f8-5aa0-45f7-817a-f705fff47b67",
+      "name": "Save Ticket"
+    },
+    "output": "main",
+    "outputIndex": 0,
+    "to": {
+      "id": "204d7287-5aa1-47bc-9455-d9fd5036150b",
+      "name": "Respond OK"
+    },
+    "inputIndex": 0
+  },
+  {
+    "from": {
+      "id": "995284e5-2eee-4ca2-b5eb-a0f7f843e6d8",
+      "name": "Valid?"
+    },
+    "output": "main",
+    "outputIndex": 0,
+    "to": {
+      "id": "4b63645b-c40e-4093-a5ee-e7df130b2d53",
+      "name": "Get Categories"
+    },
+    "inputIndex": 0
+  },
+  {
+    "from": {
+      "id": "995284e5-2eee-4ca2-b5eb-a0f7f843e6d8",
+      "name": "Valid?"
+    },
+    "output": "main",
+    "outputIndex": 1,
+    "to": {
+      "id": "ee3fe371-8d2a-46d2-8771-50bc7bbdcae4",
+      "name": "Respond Invalid"
+    },
+    "inputIndex": 0
+  },
+  {
+    "from": {
+      "id": "6b34ceee-f51c-4d5c-a310-b7b3b610f558",
+      "name": "Validate Request"
+    },
+    "output": "main",
+    "outputIndex": 0,
+    "to": {
+      "id": "995284e5-2eee-4ca2-b5eb-a0f7f843e6d8",
+      "name": "Valid?"
+    },
+    "inputIndex": 0
+  },
+  {
+    "from": {
+      "id": "64633a4d-1048-4628-a27e-5402a7a8faa9",
+      "name": "Webhook"
+    },
+    "output": "main",
+    "outputIndex": 0,
+    "to": {
+      "id": "6b34ceee-f51c-4d5c-a310-b7b3b610f558",
+      "name": "Validate Request"
+    },
+    "inputIndex": 0
+  }
+]

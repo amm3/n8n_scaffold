@@ -1,0 +1,18 @@
+{
+  "parameters": {
+    "respondWith": "json",
+    "responseBody": "={{ JSON.stringify({ ok: true, ticket_id: $('Normalise Result').first().json.ticket_id, category: $('Normalise Result').first().json.category, urgency: $('Normalise Result').first().json.urgency, reason: $('Normalise Result').first().json.reason }) }}",
+    "options": {
+      "responseCode": 200
+    }
+  },
+  "type": "n8n-nodes-base.respondToWebhook",
+  "typeVersion": 1.1,
+  "position": [
+    1900,
+    -100
+  ],
+  "id": "204d7287-5aa1-47bc-9455-d9fd5036150b",
+  "name": "Respond OK",
+  "notes": "Reads from Normalise Result rather than from $json, which here is whatever shape the Data Table insert echoed back."
+}

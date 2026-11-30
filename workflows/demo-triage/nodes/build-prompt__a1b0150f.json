@@ -1,0 +1,15 @@
+{
+  "parameters": {
+    "jsCode": {
+      "$ref": "build-prompt__a1b0150f.parameters.jsCode.js"
+    }
+  },
+  "type": "n8n-nodes-base.code",
+  "typeVersion": 2,
+  "position": [
+    880,
+    -100
+  ],
+  "id": "a1b0150f-fb1d-4906-9b91-9bfcf2555d57",
+  "name": "Build Prompt"
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Demo Triage Categories",
+  "columns": [
+    {"name": "category", "type": "string"},
+    {"name": "definition", "type": "string"},
+    {"name": "active", "type": "boolean"}
+  ]
+}

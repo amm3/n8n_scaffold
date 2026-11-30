@@ -1,0 +1,31 @@
+{
+  "table": "Demo Triage Categories",
+  "key": "category",
+  "rows": [
+    {
+      "category": "billing",
+      "definition": "The sender disputes, cannot understand, or wants to change a charge, an invoice, a refund or a payment method. A ticket that only mentions an invoice while describing some other problem does not belong here.",
+      "active": true
+    },
+    {
+      "category": "access",
+      "definition": "The sender cannot sign in or cannot reach something they are entitled to: a lost password, a locked account, a failed two-factor code, a missing permission.",
+      "active": true
+    },
+    {
+      "category": "bug",
+      "definition": "The product did something other than what it documents or what it did before: an error message, wrong output, a crash, data that did not save. The sender is describing behaviour, not asking how to do something.",
+      "active": true
+    },
+    {
+      "category": "how-to",
+      "definition": "The sender wants to know how to do something the product already does, or whether it can do it. Nothing is broken.",
+      "active": true
+    },
+    {
+      "category": "feature-request",
+      "definition": "The sender is asking for something the product does not do today.",
+      "active": true
+    }
+  ]
+}

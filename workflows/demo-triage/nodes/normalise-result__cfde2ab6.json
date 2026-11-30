@@ -1,0 +1,15 @@
+{
+  "parameters": {
+    "jsCode": {
+      "$ref": "normalise-result__cfde2ab6.parameters.jsCode.js"
+    }
+  },
+  "type": "n8n-nodes-base.code",
+  "typeVersion": 2,
+  "position": [
+    1460,
+    -100
+  ],
+  "id": "cfde2ab6-c2ff-40a9-a942-f5506d64a13f",
+  "name": "Normalise Result"
+}

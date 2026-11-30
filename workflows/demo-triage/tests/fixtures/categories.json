@@ -1,0 +1,6 @@
+[
+  {"id": 1, "category": "billing", "definition": "A charge, invoice, refund or payment method.", "active": true},
+  {"id": 2, "category": "bug", "definition": "The product did something other than documented.", "active": true},
+  {"id": 3, "category": "legacy", "definition": "Retired.", "active": false},
+  {"id": 4, "category": "", "definition": "A row somebody left half filled in.", "active": true}
+]

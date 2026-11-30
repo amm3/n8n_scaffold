@@ -1,0 +1,20 @@
+{
+  "parameters": {
+    "httpMethod": "POST",
+    "path": "demo-triage",
+    "responseMode": "responseNode",
+    "options": {}
+  },
+  "type": "n8n-nodes-base.webhook",
+  "typeVersion": 2,
+  "position": [
+    0,
+    0
+  ],
+  "id": "64633a4d-1048-4628-a27e-5402a7a8faa9",
+  "name": "Webhook",
+  "webhookId": "d52c5baf-c631-4e9e-996a-037c4573ac26",
+  "notes": {
+    "$ref": "webhook__64633a4d.notes.md"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "parameters": {
+    "jsCode": {
+      "$ref": "validate-request__6b34ceee.parameters.jsCode.js"
+    }
+  },
+  "type": "n8n-nodes-base.code",
+  "typeVersion": 2,
+  "position": [
+    220,
+    0
+  ],
+  "id": "6b34ceee-f51c-4d5c-a310-b7b3b610f558",
+  "name": "Validate Request"
+}

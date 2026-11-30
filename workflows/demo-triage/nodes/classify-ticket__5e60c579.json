@@ -1,0 +1,21 @@
+{
+  "parameters": {
+    "promptType": "define",
+    "text": {
+      "$ref": "classify-ticket__5e60c579.parameters.text.md"
+    },
+    "hasOutputParser": true,
+    "batching": {}
+  },
+  "type": "@n8n/n8n-nodes-langchain.chainLlm",
+  "typeVersion": 1.9,
+  "position": [
+    1100,
+    -100
+  ],
+  "id": "5e60c579-a18d-4933-9dcc-7f898af9a235",
+  "name": "Classify Ticket",
+  "notes": {
+    "$ref": "classify-ticket__5e60c579.notes.md"
+  }
+}

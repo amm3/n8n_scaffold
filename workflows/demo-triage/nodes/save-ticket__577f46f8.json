@@ -1,0 +1,101 @@
+{
+  "parameters": {
+    "dataTableId": {
+      "__rl": true,
+      "value": "Demo Triage Tickets",
+      "mode": "name"
+    },
+    "columns": {
+      "mappingMode": "defineBelow",
+      "value": {
+        "ticket_id": "={{ $json.ticket_id }}",
+        "subject": "={{ $json.subject }}",
+        "category": "={{ $json.category }}",
+        "urgency": "={{ $json.urgency }}",
+        "reason": "={{ $json.reason }}",
+        "note": "={{ $json.note }}",
+        "word_count": "={{ $json.word_count }}",
+        "execution_id": "={{ $execution.id }}",
+        "created": "={{ $now.toISO() }}"
+      },
+      "matchingColumns": [],
+      "schema": [
+        {
+          "id": "ticket_id",
+          "type": "string",
+          "display": true,
+          "required": false,
+          "defaultMatch": false
+        },
+        {
+          "id": "subject",
+          "type": "string",
+          "display": true,
+          "required": false,
+          "defaultMatch": false
+        },
+        {
+          "id": "category",
+          "type": "string",
+          "display": true,
+          "required": false,
+          "defaultMatch": false
+        },
+        {
+          "id": "urgency",
+          "type": "number",
+          "display": true,
+          "required": false,
+          "defaultMatch": false
+        },
+        {
+          "id": "reason",
+          "type": "string",
+          "display": true,
+          "required": false,
+          "defaultMatch": false
+        },
+        {
+          "id": "note",
+          "type": "string",
+          "display": true,
+          "required": false,
+          "defaultMatch": false
+        },
+        {
+          "id": "word_count",
+          "type": "number",
+          "display": true,
+          "required": false,
+          "defaultMatch": false
+        },
+        {
+          "id": "execution_id",
+          "type": "string",
+          "display": true,
+          "required": false,
+          "defaultMatch": false
+        },
+        {
+          "id": "created",
+          "type": "dateTime",
+          "display": true,
+          "required": false,
+          "defaultMatch": false
+        }
+      ],
+      "attemptToConvertTypes": false,
+      "convertFieldsToString": false
+    },
+    "options": {}
+  },
+  "type": "n8n-nodes-base.dataTable",
+  "typeVersion": 1.1,
+  "position": [
+    1680,
+    -100
+  ],
+  "id": "577f46f8-5aa0-45f7-817a-f705fff47b67",
+  "name": "Save Ticket",
+  "notes": "Inserts one row into Demo Triage Tickets, whose columns are workflows/demo-triage/tickets-table-spec.json."
+}

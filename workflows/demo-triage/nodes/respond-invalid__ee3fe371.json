@@ -1,0 +1,17 @@
+{
+  "parameters": {
+    "respondWith": "json",
+    "responseBody": "={{ JSON.stringify({ ok: false, error: $json.error }) }}",
+    "options": {
+      "responseCode": 400
+    }
+  },
+  "type": "n8n-nodes-base.respondToWebhook",
+  "typeVersion": 1.1,
+  "position": [
+    660,
+    200
+  ],
+  "id": "ee3fe371-8d2a-46d2-8771-50bc7bbdcae4",
+  "name": "Respond Invalid"
+}
